@@ -1,0 +1,45 @@
+# OS files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Dependencies
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Temporary renders and exports
+tmp/
+temp/
+renders/tmp/
+exports/tmp/
+*.tmp
+*.bak
+*.cache
+
+# AI generation caches
+.ai-cache/
+.midjourney-cache/
+.sd-cache/
+.stable-diffusion/
+ComfyUI/output/
+automatic1111/outputs/
+__pycache__/
+
+# Large local-only working files
+*.psd
+*.psb
+*.afphoto
+*.blend1
+
